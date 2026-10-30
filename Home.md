@@ -1,0 +1,1 @@
+This wiki should be used to document the development process to make it easier for everyone to easily follow the structure of the project and the changes made. It should also contain all of the necessary theory so everyone can understand what exactly the task is and how the model works and is trained.
